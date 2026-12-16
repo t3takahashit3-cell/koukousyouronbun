@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>高校生のための小論文AIポータル</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Shippori Mincho & Noto Sans JP & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Plus+Jakarta+Sans:wght@600;700&family=Shippori+Mincho:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind Custom Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        beige: {
+                            light: '#F7F3EB',
+                            deep: '#EFE8DC',
+                            card: '#FFFDF9',
+                            frame: '#F3ECE0',
+                            line: '#E2D9C8',
+                        },
+                        charcoal: {
+                            DEFAULT: '#2B2622',
+                            light: '#5A5149',
+                            muted: '#877C72',
+                        },
+                        accent: {
+                            terracotta: '#B85042', // AIあまのこやね
+                            sage: '#3D6B5E',       // AIやつみみ
+                            ochre: '#B37A2E',      // AIはやあきつ
+                        }
+                    },
+                    fontFamily: {
+                        mincho: ['"Shippori Mincho"', 'serif'],
+                        sans: ['"Noto Sans JP"', 'sans-serif'],
+                        en: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'editorial': '0 10px 28px -8px rgba(43, 38, 34, 0.07)',
+                        'editorial-hover': '0 20px 40px -10px rgba(43, 38, 34, 0.14)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* 上品なベージュグラデーションと微細な和紙風ドットテクスチャ */
+        body {
+            background-color: #F7F3EB;
+            background-image: 
+                radial-gradient(rgba(184, 80, 66, 0.04) 1px, transparent 0),
+                linear-gradient(145deg, #F7F3EB 0%, #EFE8DC 100%);
+            background-size: 24px 24px, 100% 100%;
+        }
+    </style>
+</head>
+<body class="text-charcoal font-sans antialiased min-h-screen md:h-screen md:overflow-hidden flex flex-col justify-between selection:bg-accent-terracotta selection:text-white">
+
+    <!-- 1. コンパクト・ヘッダー -->
+    <header class="w-full shrink-0 border-b border-beige-line/80 bg-beige-light/85 backdrop-blur-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-8 py-3 md:py-3.5 flex flex-col lg:flex-row items-center justify-between gap-2">
+            <!-- サブタイトル & メインタイトル -->
+            <div class="text-center lg:text-left">
+                <p class="font-en text-[10px] sm:text-[11px] font-bold tracking-[0.22em] text-accent-terracotta uppercase">
+                    HIGH SCHOOL ESSAY SUPPORT PORTAL
+                </p>
+                <h1 class="font-mincho font-bold text-xl sm:text-2xl lg:text-[1.65rem] text-charcoal tracking-tight leading-tight">
+                    高校生のための小論文AIポータル
+                </h1>
+            </div>
+
+            <!-- 学習の流れを示すスマートバッジ -->
+            <div class="inline-flex flex-wrap items-center justify-center gap-1.5 sm:gap-2 px-3.5 py-1.5 rounded-full bg-beige-card border border-beige-line shadow-2xs text-[11px] sm:text-xs font-medium text-charcoal-light">
+                <span class="inline-flex items-center gap-1 font-bold text-accent-sage">
+                    <span>① テーマ予測（やつみみ）</span>
+                </span>
+                <span class="text-charcoal-muted">→</span>
+                <span class="inline-flex items-center gap-1 font-bold text-accent-terracotta">
+                    <span>② 実践添削（あまのこやね）</span>
+                </span>
+                <span class="text-charcoal-muted">→</span>
+                <span class="inline-flex items-center gap-1 font-bold text-accent-ochre">
+                    <span>③ 最終チェック（はやあきつ）</span>
+                </span>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. メインエリア（3カラム横並びカード） -->
+    <main class="flex-1 flex items-center justify-center max-w-7xl w-full mx-auto px-4 sm:px-8 py-4 md:py-3">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 lg:gap-6 w-full items-stretch">
+
+            <!-- ====================================================
+                 メニュー1：AIあまのこやね
+                 ==================================================== -->
+            <a href="https://script.google.com/macros/s/AKfycbwwAdi0bhtHt3W7hV4CaRl95kfQxW0Z5RpceG2_3sQIqrdLrWSXiDBOPKbZQRyufT1z/exec"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="group relative bg-beige-card rounded-3xl p-4 lg:p-5 border border-beige-line hover:border-accent-terracotta shadow-editorial hover:shadow-editorial-hover hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between">
+                
+                <div>
+                    <!-- イラスト枠 -->
+                    <div class="relative w-full h-36 sm:h-40 lg:h-44 rounded-2xl bg-beige-frame border border-beige-line/80 mb-3.5 overflow-hidden flex items-center justify-center">
+                        <!-- ナンバーバッジ -->
+                        <span class="absolute top-2.5 left-2.5 z-10 px-2.5 py-0.5 rounded-full bg-beige-card/95 border border-beige-line text-accent-terracotta font-bold text-[11px] tracking-wide shadow-2xs">
+                            01｜本格AI添削
+                        </span>
+
+                        <!-- イラスト画像 -->
+                        <img src="https://raw.githubusercontent.com/t3takahashit3-cell/kamisama/main/amanokoya.jpeg"
+                             alt="AIあまのこやね イラスト"
+                             class="w-full h-full object-contain p-2 pt-6 sm:pt-3 group-hover:scale-105 transition-transform duration-500"
+                             onerror="this.style.display='none'; document.getElementById('fallback-amanokoyane').classList.remove('hidden');">
+
+                        <!-- 万が一の読み込みエラー時SVGフォールバック -->
+                        <svg id="fallback-amanokoyane" viewBox="0 0 200 140" class="hidden w-full h-full p-4" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="100" cy="70" r="46" fill="#B85042" fill-opacity="0.1"/>
+                            <rect x="62" y="34" width="76" height="72" rx="8" fill="#FFFDF9" stroke="#B85042" stroke-width="2"/>
+                            <line x1="74" y1="52" x2="126" y2="52" stroke="#E2D9C8" stroke-width="2.5" stroke-linecap="round"/>
+                            <line x1="74" y1="66" x2="126" y2="66" stroke="#E2D9C8" stroke-width="2.5" stroke-linecap="round"/>
+                            <line x1="74" y1="80" x2="108" y2="80" stroke="#B85042" stroke-width="2.5" stroke-linecap="round"/>
+                            <path d="M114 82L120 88L130 76" stroke="#B85042" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+
+                    <!-- キャッチコピー -->
+                    <p class="text-accent-terracotta font-bold text-xs lg:text-[13px] tracking-wide mb-1">
+                        合格答案へ導く、あなた専属のAI添削師
+                    </p>
+
+                    <!-- タイトル -->
+                    <div class="flex items-baseline justify-between mb-2">
+                        <h2 class="font-mincho font-bold text-xl lg:text-[1.4rem] text-charcoal tracking-tight group-hover:text-accent-terracotta transition-colors">
+                            AIあまのこやね
+                        </h2>
+                        <span class="font-en text-[10px] font-bold text-charcoal-muted tracking-widest">AMANOKOYANE</span>
+                    </div>
+
+                    <!-- 説明文 -->
+                    <p class="text-charcoal-light text-xs lg:text-[13px] leading-[1.68] mb-4">
+                        書いた小論文をその場で本格添削！用意された課題だけでなく、志望校の過去問や自分で設定した自由テーマにも対応。論理構成や表現力を磨き、合格レベルの答案へ引き上げます。
+                    </p>
+                </div>
+
+                <!-- CTAボタン -->
+                <div class="w-full py-2.5 lg:py-3 px-4 rounded-xl bg-accent-terracotta/10 text-accent-terracotta border border-accent-terracotta/30 font-bold text-xs lg:text-[13px] text-center group-hover:bg-accent-terracotta group-hover:text-white group-hover:border-accent-terracotta transition-all duration-300">
+                    小論文を添削してもらう →
+                </div>
+            </a>
+
+            <!-- ====================================================
+                 メニュー2：AIやつみみ
+                 ==================================================== -->
+            <a href="https://script.google.com/macros/s/AKfycbz4d4pcCzDY9I0ayspX9kZfd7i5HUe2Wp2WwbGagOy4FshGd3_1RlBdW_5X163qWILL/exec"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="group relative bg-beige-card rounded-3xl p-4 lg:p-5 border border-beige-line hover:border-accent-sage shadow-editorial hover:shadow-editorial-hover hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between">
+                
+                <div>
+                    <!-- イラスト枠 -->
+                    <div class="relative w-full h-36 sm:h-40 lg:h-44 rounded-2xl bg-beige-frame border border-beige-line/80 mb-3.5 overflow-hidden flex items-center justify-center">
+                        <!-- ナンバーバッジ -->
+                        <span class="absolute top-2.5 left-2.5 z-10 px-2.5 py-0.5 rounded-full bg-beige-card/95 border border-beige-line text-accent-sage font-bold text-[11px] tracking-wide shadow-2xs">
+                            02｜テーマ予測・ニュース
+                        </span>
+
+                        <!-- イラスト画像 -->
+                        <img src="https://raw.githubusercontent.com/t3takahashit3-cell/kamisama/main/yatsumimi2.jpeg"
+                             alt="AIやつみみ イラスト"
+                             class="w-full h-full object-contain p-2 pt-6 sm:pt-3 group-hover:scale-105 transition-transform duration-500"
+                             onerror="this.style.display='none'; document.getElementById('fallback-yatsumimi').classList.remove('hidden');">
+
+                        <!-- 万が一の読み込みエラー時SVGフォールバック -->
+                        <svg id="fallback-yatsumimi" viewBox="0 0 200 140" class="hidden w-full h-full p-4" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="100" cy="70" r="46" fill="#3D6B5E" fill-opacity="0.1"/>
+                            <circle cx="100" cy="70" r="32" fill="#FFFDF9" stroke="#3D6B5E" stroke-width="2"/>
+                            <polygon points="100,48 106,70 100,75 94,70" fill="#3D6B5E"/>
+                            <polygon points="100,92 106,70 100,65 94,70" fill="#E2D9C8"/>
+                            <circle cx="100" cy="70" r="3" fill="#2B2622"/>
+                        </svg>
+                    </div>
+
+                    <!-- キャッチコピー -->
+                    <p class="text-accent-sage font-bold text-xs lg:text-[13px] tracking-wide mb-1">
+                        出題傾向と最新ニュースを先読み分析
+                    </p>
+
+                    <!-- タイトル -->
+                    <div class="flex items-baseline justify-between mb-2">
+                        <h2 class="font-mincho font-bold text-xl lg:text-[1.4rem] text-charcoal tracking-tight group-hover:text-accent-sage transition-colors">
+                            AIやつみみ
+                        </h2>
+                        <span class="font-en text-[10px] font-bold text-charcoal-muted tracking-widest">YATSUMIMI</span>
+                    </div>
+
+                    <!-- 説明文 -->
+                    <p class="text-charcoal-light text-xs lg:text-[13px] leading-[1.68] mb-4">
+                        「本番でどんなテーマが出るの？」を徹底シミュレーション！志望学部やキーワードから予想問題を抽出し、関連する最新ニュースも自動検索。小論文のネタ探しと対策がこれひとつで完結します。
+                    </p>
+                </div>
+
+                <!-- CTAボタン -->
+                <div class="w-full py-2.5 lg:py-3 px-4 rounded-xl bg-accent-sage/10 text-accent-sage border border-accent-sage/30 font-bold text-xs lg:text-[13px] text-center group-hover:bg-accent-sage group-hover:text-white group-hover:border-accent-sage transition-all duration-300">
+                    出題テーマを予測する →
+                </div>
+            </a>
+
+            <!-- ====================================================
+                 メニュー3：AIはやあきつ
+                 ==================================================== -->
+            <a href="https://script.google.com/macros/s/AKfycbx2UBr1s2w_8QltmgyRt2tjtAu6JiOPeF_yDI_lxJGHLhrzFaSmkakZuNuK5HZCTMs-5g/exec"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="group relative bg-beige-card rounded-3xl p-4 lg:p-5 border border-beige-line hover:border-accent-ochre shadow-editorial hover:shadow-editorial-hover hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between">
+                
+                <div>
+                    <!-- イラスト枠 -->
+                    <div class="relative w-full h-36 sm:h-40 lg:h-44 rounded-2xl bg-beige-frame border border-beige-line/80 mb-3.5 overflow-hidden flex items-center justify-center">
+                        <!-- ナンバーバッジ -->
+                        <span class="absolute top-2.5 left-2.5 z-10 px-2.5 py-0.5 rounded-full bg-beige-card/95 border border-beige-line text-accent-ochre font-bold text-[11px] tracking-wide shadow-2xs">
+                            03｜AI文章度判定
+                        </span>
+
+                        <!-- イラスト画像 -->
+                        <img src="https://raw.githubusercontent.com/t3takahashit3-cell/kamisama/main/hayaakitu.png"
+                             alt="AIはやあきつ イラスト"
+                             class="w-full h-full object-contain p-2 pt-6 sm:pt-3 group-hover:scale-105 transition-transform duration-500"
+                             onerror="this.style.display='none'; document.getElementById('fallback-hayaakitsu').classList.remove('hidden');">
+
+                        <!-- 万が一の読み込みエラー時SVGフォールバック -->
+                        <svg id="fallback-hayaakitsu" viewBox="0 0 200 140" class="hidden w-full h-full p-4" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="100" cy="70" r="46" fill="#B37A2E" fill-opacity="0.1"/>
+                            <circle cx="94" cy="64" r="24" fill="#FFFDF9" stroke="#B37A2E" stroke-width="2"/>
+                            <line x1="111" y1="81" x2="128" y2="98" stroke="#B37A2E" stroke-width="3.5" stroke-linecap="round"/>
+                            <path d="M84 64L91 71L105 57" stroke="#B37A2E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+
+                    <!-- キャッチコピー -->
+                    <p class="text-accent-ochre font-bold text-xs lg:text-[13px] tracking-wide mb-1">
+                        その文章、「AIっぽさ」が出ていませんか？
+                    </p>
+
+                    <!-- タイトル -->
+                    <div class="flex items-baseline justify-between mb-2">
+                        <h2 class="font-mincho font-bold text-xl lg:text-[1.4rem] text-charcoal tracking-tight group-hover:text-accent-ochre transition-colors">
+                            AIはやあきつ
+                        </h2>
+                        <span class="font-en text-[10px] font-bold text-charcoal-muted tracking-widest">HAYAAKITSU</span>
+                    </div>
+
+                    <!-- 説明文 -->
+                    <p class="text-charcoal-light text-xs lg:text-[13px] leading-[1.68] mb-4">
+                        AIに頼りすぎた文章は、採点官に見抜かれてしまうかも…？作成した文章がAIによって生成された可能性を客観的に判定。自分の言葉で書けているか提出前に最終チェック！
+                    </p>
+                </div>
+
+                <!-- CTAボタン -->
+                <div class="w-full py-2.5 lg:py-3 px-4 rounded-xl bg-accent-ochre/10 text-accent-ochre border border-accent-ochre/30 font-bold text-xs lg:text-[13px] text-center group-hover:bg-accent-ochre group-hover:text-white group-hover:border-accent-ochre transition-all duration-300">
+                    AI文章度を判定する →
+                </div>
+            </a>
+
+        </div>
+    </main>
+
+    <!-- 3. シンプル・フッター -->
+    <footer class="w-full shrink-0 border-t border-beige-line/70 bg-beige-light/70">
+        <div class="max-w-7xl mx-auto px-4 sm:px-8 h-9 lg:h-10 flex items-center justify-center">
+            <p class="font-en text-xs font-semibold tracking-widest text-charcoal-muted">
+                &copy; KOKUZO
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
